@@ -3,8 +3,8 @@
 This document describes the available API endpoints, required authentication, request/response shapes, and Postman instructions for testing. Import the included `postman_collection.json` into Postman to run examples.
 
 Base URL
-- Local development:  `https://render.com/docs/node-version`
-- Use the Postman environment variable `{{baseUrl}}` (default value:  `https://render.com/docs/node-version`).
+- Local development: `https://task-management-deployment-kl38.onrender.com`
+- Use the Postman environment variable `{{baseUrl}}` (default value:  `https://task-management-deployment-kl38.onrender.com`).
 
 Authentication
 - Type: JWT Bearer
