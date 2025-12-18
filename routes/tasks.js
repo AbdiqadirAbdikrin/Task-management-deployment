@@ -265,7 +265,7 @@ router.delete("/subtasks/:id", async (req, res) => {
     const { id } = req.params;
     const deletedSubtask = await deleteSubtask(id, req.user.id);
 
-    // TODO: Add proper HTTP status code for successful deletion
+    // TODO: Add proper HTTP status code for successful deletion;
     res.status(200).json({
       success: true,
       data: deletedSubtask,
